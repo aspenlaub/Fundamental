@@ -19,12 +19,35 @@
     <Compile Remove="Migrations\20181114104751_EfCore.cs" />
   </ItemGroup>
   <ItemGroup>
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-net472\Microsoft.Bcl.AsyncInterfaces.dll" />
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-net472\Microsoft.Build.Locator.dll" />
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe" />
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe.config" />
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.Contracts.dll" />
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.Contracts.pdb" />
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-net472\Microsoft.IO.Redist.dll" />
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-net472\System.Buffers.dll" />
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-net472\System.IO.Pipelines.dll" />
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-net472\System.Memory.dll" />
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-net472\System.Numerics.Vectors.dll" />
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-net472\System.Runtime.CompilerServices.Unsafe.dll" />
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-net472\System.Text.Encodings.Web.dll" />
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-net472\System.Text.Json.dll" />
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-net472\System.Threading.Tasks.Extensions.dll" />
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-netcore\Microsoft.Build.Locator.dll" />
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.deps.json" />
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll" />
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.runtimeconfig.json" />
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.Contracts.dll" />
+    <Content Remove="C:\Users\viper\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\5.12.0\contentFiles\any\any\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.Contracts.pdb" />
+  </ItemGroup>
+  <ItemGroup>
     <PackageReference Include="Microsoft.CodeAnalysis.Common" Version="5.12.0" />
     <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="5.12.0" />
     <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.12.0" />
     <PackageReference Include="Microsoft.CodeAnalysis.Workspaces.Common" Version="5.12.0" />
     <PackageReference Include="Microsoft.CodeAnalysis.Workspaces.MSBuild" Version="5.12.0" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.16.0">
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="11.0.1">
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
