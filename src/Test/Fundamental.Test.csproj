@@ -24,7 +24,7 @@
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'" />
   <ItemGroup>
     <PackageReference Include="Microsoft.CodeAnalysis.Workspaces.Common" Version="5.13.0" />
-    <PackageReference Include="Seoa" Version="2.0.2714.501" />
+    <PackageReference Include="Seoa" Version="2.0.2716.463" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\Fundamental.csproj" />
